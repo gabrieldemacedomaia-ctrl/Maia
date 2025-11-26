@@ -1,0 +1,7 @@
+name: MobCapturePlus
+main: me.gabriel.mobcapture.MobCapturePlus
+version: 1.0.0
+api-version: 1.21
+commands:
+  givecaptureitem:
+    description: Da o item de captura
